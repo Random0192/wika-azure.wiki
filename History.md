@@ -1,0 +1,3 @@
+Quincy Jones nie żyje. Legendarny producent miał 91 lat
+
+Quincy Jones odnosił niebywałe sukcesy jako producent, jest uznawany za jedną z najważniejszych postaci amerykańskiej muzyki przełomu XX i XXI w. Do jego najbardziej znanych sukcesów należały m.in. produkcja krążków Michaela Jacksona: "Off the Wall", "Thriller" i "Bad". Uczyniły one wokalistę największą gwiazdą popu w historii. Wyprodukował również ikoniczną piosenkę "We Are The World".
