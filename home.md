@@ -1,0 +1,1 @@
+Ponadto Quincy Jones współpracował m.in. z Frankiem Sinatrą, Rayem Charlesem, Countem Basiem, Dukiem Ellingtonem, Arethą Franklin czy Donną Summer. W ciągu trwającej ponad 70 lat kariery nominowano go do Grammy aż 80 razy, zdobył 28 statuetek oraz tytuł Grammy Legend wręczany ikonom muzyki (1992). 
